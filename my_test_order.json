@@ -1,0 +1,15 @@
+[
+  {
+    "firstName": "Test",
+    "lastName": "User",
+    "phone": "+79991234567",
+    "email": "test@example.com",
+    "items": [
+      {
+        "productName": "Test Product",
+        "quantity": 1,
+        "initialPrice": 1000
+      }
+    ]
+  }
+]

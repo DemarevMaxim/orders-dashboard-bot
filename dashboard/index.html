@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Orders Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<h2>Orders per Day</h2>
+
+<canvas id="ordersChart"></canvas>
+
+<script>
+
+const SUPABASE_URL = "https://qiefiiynjrbgyzpwnrcm.supabase.co";
+const SUPABASE_KEY = "sb_publishable_eHgdfHV6SMQQ-4cLxDiYpA_HTdS-4Cp";
+
+async function loadData() {
+
+    const response = await fetch(
+        `${SUPABASE_URL}/rest/v1/orders?select=created_at`,
+        {
+            headers: {
+                "apikey": SUPABASE_KEY,
+                "Authorization": `Bearer ${SUPABASE_KEY}`
+            }
+        }
+    );
+
+    const data = await response.json();
+
+    const counts = {};
+
+    data.forEach(order => {
+
+        const date = order.created_at.split("T")[0];
+
+        if (!counts[date]) {
+            counts[date] = 0;
+        }
+
+        counts[date]++;
+
+    });
+
+    const labels = Object.keys(counts);
+    const values = Object.values(counts);
+
+    const ctx = document.getElementById("ordersChart");
+    new Chart(ctx, {
+    type: "bar",
+    data: {
+        labels: labels,
+        datasets: [{
+            label: "Orders per day",
+            data: values,
+            borderWidth: 1
+        }]
+    },
+    options: {
+        responsive: true,
+        scales: {
+            y: {
+                beginAtZero: true
+            }
+        }
+    }
+});
+
+
+}
+
+loadData();
+
+</script>
+
+</body>
+</html>

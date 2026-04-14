@@ -1,0 +1,822 @@
+[
+  {
+    "firstName": "Айгуль",
+    "lastName": "Касымова",
+    "phone": "+77001234501",
+    "email": "aigul.kasymova@example.com",
+    "items": [
+      {
+        "productName": "Корректирующее бельё Nova Classic",
+        "quantity": 1,
+        "initialPrice": 15000
+      }
+    ]
+  },
+  {
+    "firstName": "Дина",
+    "lastName": "Жуматова",
+    "phone": "+77012345602",
+    "email": "dina.zhumatova@example.com",
+    "items": [
+      {
+        "productName": "Утягивающий комбидресс Nova Slim",
+        "quantity": 1,
+        "initialPrice": 28000
+      },
+      {
+        "productName": "Корректирующие шорты Nova Shape",
+        "quantity": 1,
+        "initialPrice": 12000
+      }
+    ]
+  },
+  {
+    "firstName": "Нургуль",
+    "lastName": "Ахметова",
+    "phone": "+77023456703",
+    "email": "nurgul.akhmetova@example.com",
+    "items": [
+      {
+        "productName": "Бюстье корректирующее Nova Lift",
+        "quantity": 1,
+        "initialPrice": 22000
+      },
+      {
+        "productName": "Утягивающие леггинсы Nova Fit",
+        "quantity": 2,
+        "initialPrice": 18000
+      }
+    ]
+  },
+  {
+    "firstName": "Малика",
+    "lastName": "Сейткали",
+    "phone": "+77034567804",
+    "email": "malika.seitkali@example.com",
+    "items": [
+      {
+        "productName": "Корректирующее бельё Nova Classic",
+        "quantity": 3,
+        "initialPrice": 15000
+      }
+    ]
+  },
+  {
+    "firstName": "Зарина",
+    "lastName": "Байжанова",
+    "phone": "+77045678905",
+    "email": "zarina.baijanova@example.com",
+    "items": [
+      {
+        "productName": "Утягивающий комбидресс Nova Slim",
+        "quantity": 2,
+        "initialPrice": 28000
+      }
+    ]
+  },
+  {
+    "firstName": "Ирина",
+    "lastName": "Соколова",
+    "phone": "+77056789006",
+    "email": "irina.sokolova@example.com",
+    "items": [
+      {
+        "productName": "Корректирующие шорты Nova Shape",
+        "quantity": 1,
+        "initialPrice": 12000
+      }
+    ]
+  },
+  {
+    "firstName": "Светлана",
+    "lastName": "Морозова",
+    "phone": "+77067890107",
+    "email": "svetlana.morozova@example.com",
+    "items": [
+      {
+        "productName": "Бюстье корректирующее Nova Lift",
+        "quantity": 1,
+        "initialPrice": 22000
+      }
+    ]
+  },
+  {
+    "firstName": "Гульнара",
+    "lastName": "Кенжебаева",
+    "phone": "+77078901208",
+    "email": "gulnara.kenjebaeva@example.com",
+    "items": [
+      {
+        "productName": "Утягивающие леггинсы Nova Fit",
+        "quantity": 1,
+        "initialPrice": 18000
+      },
+      {
+        "productName": "Корректирующие шорты Nova Shape",
+        "quantity": 2,
+        "initialPrice": 12000
+      }
+    ]
+  },
+  {
+    "firstName": "Анара",
+    "lastName": "Мухамедова",
+    "phone": "+77089012309",
+    "email": "anara.mukhamedova@example.com",
+    "items": [
+      {
+        "productName": "Корректирующее бельё Nova Classic",
+        "quantity": 1,
+        "initialPrice": 15000
+      },
+      {
+        "productName": "Утягивающий комбидресс Nova Slim",
+        "quantity": 1,
+        "initialPrice": 28000
+      },
+      {
+        "productName": "Корректирующие шорты Nova Shape",
+        "quantity": 1,
+        "initialPrice": 12000
+      }
+    ]
+  },
+  {
+    "firstName": "Камила",
+    "lastName": "Досова",
+    "phone": "+77090123410",
+    "email": "kamila.dosova@example.com",
+    "items": [
+      {
+        "productName": "Утягивающее боди Nova Body",
+        "quantity": 1,
+        "initialPrice": 35000
+      }
+    ]
+  },
+  {
+    "firstName": "Жанар",
+    "lastName": "Алиева",
+    "phone": "+77001234511",
+    "email": "zhanar.alieva@example.com",
+    "items": [
+      {
+        "productName": "Бюстье корректирующее Nova Lift",
+        "quantity": 2,
+        "initialPrice": 22000
+      },
+      {
+        "productName": "Утягивающие леггинсы Nova Fit",
+        "quantity": 1,
+        "initialPrice": 18000
+      }
+    ]
+  },
+  {
+    "firstName": "Самал",
+    "lastName": "Нурланова",
+    "phone": "+77012345612",
+    "email": "samal.nurlanova@example.com",
+    "items": [
+      {
+        "productName": "Корректирующие шорты Nova Shape",
+        "quantity": 1,
+        "initialPrice": 12000
+      }
+    ]
+  },
+  {
+    "firstName": "Назгуль",
+    "lastName": "Бекова",
+    "phone": "+77023456713",
+    "email": "nazgul.bekova@example.com",
+    "items": [
+      {
+        "productName": "Утягивающее боди Nova Body",
+        "quantity": 1,
+        "initialPrice": 35000
+      },
+      {
+        "productName": "Утягивающий комбидресс Nova Slim",
+        "quantity": 1,
+        "initialPrice": 28000
+      }
+    ]
+  },
+  {
+    "firstName": "Татьяна",
+    "lastName": "Петрова",
+    "phone": "+77034567814",
+    "email": "tatyana.petrova@example.com",
+    "items": [
+      {
+        "productName": "Корректирующее бельё Nova Classic",
+        "quantity": 2,
+        "initialPrice": 15000
+      }
+    ]
+  },
+  {
+    "firstName": "Алия",
+    "lastName": "Сарсенова",
+    "phone": "+77045678915",
+    "email": "aliya.sarsenova@example.com",
+    "items": [
+      {
+        "productName": "Утягивающие леггинсы Nova Fit",
+        "quantity": 2,
+        "initialPrice": 18000
+      },
+      {
+        "productName": "Бюстье корректирующее Nova Lift",
+        "quantity": 1,
+        "initialPrice": 22000
+      }
+    ]
+  },
+  {
+    "firstName": "Венера",
+    "lastName": "Исмаилова",
+    "phone": "+77056789016",
+    "email": "venera.ismailova@example.com",
+    "items": [
+      {
+        "productName": "Утягивающий комбидресс Nova Slim",
+        "quantity": 1,
+        "initialPrice": 28000
+      }
+    ]
+  },
+  {
+    "firstName": "Меруерт",
+    "lastName": "Жакупова",
+    "phone": "+77067890117",
+    "email": "meruyert.zhakupova@example.com",
+    "items": [
+      {
+        "productName": "Утягивающее боди Nova Body",
+        "quantity": 2,
+        "initialPrice": 35000
+      },
+      {
+        "productName": "Корректирующее бельё Nova Classic",
+        "quantity": 1,
+        "initialPrice": 15000
+      }
+    ]
+  },
+  {
+    "firstName": "Ботагоз",
+    "lastName": "Оспанова",
+    "phone": "+77078901218",
+    "email": "botagoz.ospanova@example.com",
+    "items": [
+      {
+        "productName": "Корректирующие шорты Nova Shape",
+        "quantity": 3,
+        "initialPrice": 12000
+      }
+    ]
+  },
+  {
+    "firstName": "Оксана",
+    "lastName": "Белова",
+    "phone": "+77089012319",
+    "email": "oksana.belova@example.com",
+    "items": [
+      {
+        "productName": "Бюстье корректирующее Nova Lift",
+        "quantity": 1,
+        "initialPrice": 22000
+      },
+      {
+        "productName": "Утягивающий комбидресс Nova Slim",
+        "quantity": 1,
+        "initialPrice": 28000
+      }
+    ]
+  },
+  {
+    "firstName": "Гульмира",
+    "lastName": "Токтарова",
+    "phone": "+77090123420",
+    "email": "gulmira.toktarova@example.com",
+    "items": [
+      {
+        "productName": "Утягивающие леггинсы Nova Fit",
+        "quantity": 3,
+        "initialPrice": 18000
+      }
+    ]
+  },
+  {
+    "firstName": "Диана",
+    "lastName": "Ергалиева",
+    "phone": "+77001234521",
+    "email": "diana.ergalieva@example.com",
+    "items": [
+      {
+        "productName": "Утягивающее боди Nova Body",
+        "quantity": 1,
+        "initialPrice": 35000
+      },
+      {
+        "productName": "Корректирующие шорты Nova Shape",
+        "quantity": 1,
+        "initialPrice": 12000
+      },
+      {
+        "productName": "Утягивающий комбидресс Nova Slim",
+        "quantity": 1,
+        "initialPrice": 28000
+      }
+    ]
+  },
+  {
+    "firstName": "Эльмира",
+    "lastName": "Садуакасова",
+    "phone": "+77012345622",
+    "email": "elmira.saduakasova@example.com",
+    "items": [
+      {
+        "productName": "Корректирующее бельё Nova Classic",
+        "quantity": 1,
+        "initialPrice": 15000
+      }
+    ]
+  },
+  {
+    "firstName": "Карина",
+    "lastName": "Демченко",
+    "phone": "+77023456723",
+    "email": "karina.demchenko@example.com",
+    "items": [
+      {
+        "productName": "Бюстье корректирующее Nova Lift",
+        "quantity": 1,
+        "initialPrice": 22000
+      },
+      {
+        "productName": "Корректирующие шорты Nova Shape",
+        "quantity": 2,
+        "initialPrice": 12000
+      }
+    ]
+  },
+  {
+    "firstName": "Акмарал",
+    "lastName": "Нуркасымова",
+    "phone": "+77034567824",
+    "email": "akmaral.nurkasymova@example.com",
+    "items": [
+      {
+        "productName": "Утягивающие леггинсы Nova Fit",
+        "quantity": 2,
+        "initialPrice": 18000
+      }
+    ]
+  },
+  {
+    "firstName": "Лаура",
+    "lastName": "Амангельдина",
+    "phone": "+77045678925",
+    "email": "laura.amangeldina@example.com",
+    "items": [
+      {
+        "productName": "Утягивающее боди Nova Body",
+        "quantity": 1,
+        "initialPrice": 35000
+      },
+      {
+        "productName": "Бюстье корректирующее Nova Lift",
+        "quantity": 1,
+        "initialPrice": 22000
+      }
+    ]
+  },
+  {
+    "firstName": "Перизат",
+    "lastName": "Шарипова",
+    "phone": "+77056789026",
+    "email": "perizat.sharipova@example.com",
+    "items": [
+      {
+        "productName": "Корректирующее бельё Nova Classic",
+        "quantity": 1,
+        "initialPrice": 15000
+      },
+      {
+        "productName": "Корректирующие шорты Nova Shape",
+        "quantity": 1,
+        "initialPrice": 12000
+      }
+    ]
+  },
+  {
+    "firstName": "Жанна",
+    "lastName": "Кузнецова",
+    "phone": "+77067890127",
+    "email": "zhanna.kuznetsova@example.com",
+    "items": [
+      {
+        "productName": "Утягивающий комбидресс Nova Slim",
+        "quantity": 2,
+        "initialPrice": 28000
+      },
+      {
+        "productName": "Утягивающие леггинсы Nova Fit",
+        "quantity": 1,
+        "initialPrice": 18000
+      }
+    ]
+  },
+  {
+    "firstName": "Асель",
+    "lastName": "Кожахметова",
+    "phone": "+77078901228",
+    "email": "asel.kozhakhmetova@example.com",
+    "items": [
+      {
+        "productName": "Бюстье корректирующее Nova Lift",
+        "quantity": 3,
+        "initialPrice": 22000
+      }
+    ]
+  },
+  {
+    "firstName": "Рита",
+    "lastName": "Волкова",
+    "phone": "+77089012329",
+    "email": "rita.volkova@example.com",
+    "items": [
+      {
+        "productName": "Корректирующие шорты Nova Shape",
+        "quantity": 1,
+        "initialPrice": 12000
+      }
+    ]
+  },
+  {
+    "firstName": "Сабина",
+    "lastName": "Асанова",
+    "phone": "+77090123430",
+    "email": "sabina.asanova@example.com",
+    "items": [
+      {
+        "productName": "Утягивающее боди Nova Body",
+        "quantity": 2,
+        "initialPrice": 35000
+      }
+    ]
+  },
+  {
+    "firstName": "Мадина",
+    "lastName": "Рахимбекова",
+    "phone": "+77001234531",
+    "email": "madina.rakhimbekova@example.com",
+    "items": [
+      {
+        "productName": "Утягивающий комбидресс Nova Slim",
+        "quantity": 1,
+        "initialPrice": 28000
+      },
+      {
+        "productName": "Утягивающие леггинсы Nova Fit",
+        "quantity": 1,
+        "initialPrice": 18000
+      },
+      {
+        "productName": "Корректирующее бельё Nova Classic",
+        "quantity": 1,
+        "initialPrice": 15000
+      }
+    ]
+  },
+  {
+    "firstName": "Гульсим",
+    "lastName": "Байкенова",
+    "phone": "+77012345632",
+    "email": "gulsim.baikenova@example.com",
+    "items": [
+      {
+        "productName": "Корректирующие шорты Nova Shape",
+        "quantity": 2,
+        "initialPrice": 12000
+      },
+      {
+        "productName": "Бюстье корректирующее Nova Lift",
+        "quantity": 1,
+        "initialPrice": 22000
+      }
+    ]
+  },
+  {
+    "firstName": "Надежда",
+    "lastName": "Захарова",
+    "phone": "+77023456733",
+    "email": "nadezhda.zakharova@example.com",
+    "items": [
+      {
+        "productName": "Утягивающее боди Nova Body",
+        "quantity": 1,
+        "initialPrice": 35000
+      }
+    ]
+  },
+  {
+    "firstName": "Айнур",
+    "lastName": "Мусаева",
+    "phone": "+77034567834",
+    "email": "ainur.musaeva@example.com",
+    "items": [
+      {
+        "productName": "Корректирующее бельё Nova Classic",
+        "quantity": 1,
+        "initialPrice": 15000
+      },
+      {
+        "productName": "Утягивающий комбидресс Nova Slim",
+        "quantity": 2,
+        "initialPrice": 28000
+      }
+    ]
+  },
+  {
+    "firstName": "Шолпан",
+    "lastName": "Нурмагамбетова",
+    "phone": "+77045678935",
+    "email": "sholpan.nurmagambetova@example.com",
+    "items": [
+      {
+        "productName": "Утягивающие леггинсы Nova Fit",
+        "quantity": 1,
+        "initialPrice": 18000
+      }
+    ]
+  },
+  {
+    "firstName": "Арина",
+    "lastName": "Новикова",
+    "phone": "+77056789036",
+    "email": "arina.novikova@example.com",
+    "items": [
+      {
+        "productName": "Бюстье корректирующее Nova Lift",
+        "quantity": 2,
+        "initialPrice": 22000
+      },
+      {
+        "productName": "Утягивающее боди Nova Body",
+        "quantity": 1,
+        "initialPrice": 35000
+      }
+    ]
+  },
+  {
+    "firstName": "Зульфия",
+    "lastName": "Тулеукова",
+    "phone": "+77067890137",
+    "email": "zulfiya.tuleukhova@example.com",
+    "items": [
+      {
+        "productName": "Корректирующие шорты Nova Shape",
+        "quantity": 1,
+        "initialPrice": 12000
+      },
+      {
+        "productName": "Утягивающий комбидресс Nova Slim",
+        "quantity": 1,
+        "initialPrice": 28000
+      }
+    ]
+  },
+  {
+    "firstName": "Айдана",
+    "lastName": "Смагулова",
+    "phone": "+77078901238",
+    "email": "aidana.smagulova@example.com",
+    "items": [
+      {
+        "productName": "Утягивающее боди Nova Body",
+        "quantity": 1,
+        "initialPrice": 35000
+      },
+      {
+        "productName": "Утягивающие леггинсы Nova Fit",
+        "quantity": 1,
+        "initialPrice": 18000
+      },
+      {
+        "productName": "Бюстье корректирующее Nova Lift",
+        "quantity": 1,
+        "initialPrice": 22000
+      }
+    ]
+  },
+  {
+    "firstName": "Маргарита",
+    "lastName": "Ковалёва",
+    "phone": "+77089012339",
+    "email": "margarita.kovaleva@example.com",
+    "items": [
+      {
+        "productName": "Корректирующее бельё Nova Classic",
+        "quantity": 2,
+        "initialPrice": 15000
+      },
+      {
+        "productName": "Корректирующие шорты Nova Shape",
+        "quantity": 1,
+        "initialPrice": 12000
+      }
+    ]
+  },
+  {
+    "firstName": "Толкын",
+    "lastName": "Жумагулова",
+    "phone": "+77090123440",
+    "email": "tolkyn.zhumagulova@example.com",
+    "items": [
+      {
+        "productName": "Утягивающий комбидресс Nova Slim",
+        "quantity": 3,
+        "initialPrice": 28000
+      }
+    ]
+  },
+  {
+    "firstName": "Тамара",
+    "lastName": "Горбунова",
+    "phone": "+77001234541",
+    "email": "tamara.gorbunova@example.com",
+    "items": [
+      {
+        "productName": "Утягивающие леггинсы Nova Fit",
+        "quantity": 1,
+        "initialPrice": 18000
+      },
+      {
+        "productName": "Утягивающее боди Nova Body",
+        "quantity": 1,
+        "initialPrice": 35000
+      }
+    ]
+  },
+  {
+    "firstName": "Раушан",
+    "lastName": "Абдрахманова",
+    "phone": "+77012345642",
+    "email": "raushan.abdrakhmanova@example.com",
+    "items": [
+      {
+        "productName": "Бюстье корректирующее Nova Lift",
+        "quantity": 1,
+        "initialPrice": 22000
+      }
+    ]
+  },
+  {
+    "firstName": "Инкар",
+    "lastName": "Байменова",
+    "phone": "+77023456743",
+    "email": "inkar.baimenova@example.com",
+    "items": [
+      {
+        "productName": "Корректирующее бельё Nova Classic",
+        "quantity": 1,
+        "initialPrice": 15000
+      },
+      {
+        "productName": "Утягивающий комбидресс Nova Slim",
+        "quantity": 1,
+        "initialPrice": 28000
+      },
+      {
+        "productName": "Утягивающие леггинсы Nova Fit",
+        "quantity": 2,
+        "initialPrice": 18000
+      }
+    ]
+  },
+  {
+    "firstName": "Эльвира",
+    "lastName": "Кариева",
+    "phone": "+77034567844",
+    "email": "elvira.karieva@example.com",
+    "items": [
+      {
+        "productName": "Корректирующие шорты Nova Shape",
+        "quantity": 2,
+        "initialPrice": 12000
+      }
+    ]
+  },
+  {
+    "firstName": "Юлия",
+    "lastName": "Симонова",
+    "phone": "+77045678945",
+    "email": "yulia.simonova@example.com",
+    "items": [
+      {
+        "productName": "Утягивающее боди Nova Body",
+        "quantity": 1,
+        "initialPrice": 35000
+      },
+      {
+        "productName": "Бюстье корректирующее Nova Lift",
+        "quantity": 1,
+        "initialPrice": 22000
+      }
+    ]
+  },
+  {
+    "firstName": "Асем",
+    "lastName": "Калиева",
+    "phone": "+77056789046",
+    "email": "asem.kalieva@example.com",
+    "items": [
+      {
+        "productName": "Утягивающий комбидресс Nova Slim",
+        "quantity": 1,
+        "initialPrice": 28000
+      },
+      {
+        "productName": "Корректирующие шорты Nova Shape",
+        "quantity": 1,
+        "initialPrice": 12000
+      }
+    ]
+  },
+  {
+    "firstName": "Бибигуль",
+    "lastName": "Ибрагимова",
+    "phone": "+77067890147",
+    "email": "bibigul.ibragimova@example.com",
+    "items": [
+      {
+        "productName": "Корректирующее бельё Nova Classic",
+        "quantity": 2,
+        "initialPrice": 15000
+      },
+      {
+        "productName": "Утягивающие леггинсы Nova Fit",
+        "quantity": 2,
+        "initialPrice": 18000
+      }
+    ]
+  },
+  {
+    "firstName": "Виктория",
+    "lastName": "Романова",
+    "phone": "+77078901248",
+    "email": "viktoriya.romanova@example.com",
+    "items": [
+      {
+        "productName": "Утягивающее боди Nova Body",
+        "quantity": 3,
+        "initialPrice": 35000
+      }
+    ]
+  },
+  {
+    "firstName": "Ажар",
+    "lastName": "Абенова",
+    "phone": "+77089012349",
+    "email": "azhar.abenova@example.com",
+    "items": [
+      {
+        "productName": "Бюстье корректирующее Nova Lift",
+        "quantity": 1,
+        "initialPrice": 22000
+      },
+      {
+        "productName": "Корректирующее бельё Nova Classic",
+        "quantity": 1,
+        "initialPrice": 15000
+      }
+    ]
+  },
+  {
+    "firstName": "Феруза",
+    "lastName": "Юсупова",
+    "phone": "+77090123450",
+    "email": "feruza.yusupova@example.com",
+    "items": [
+      {
+        "productName": "Утягивающий комбидресс Nova Slim",
+        "quantity": 1,
+        "initialPrice": 28000
+      },
+      {
+        "productName": "Утягивающее боди Nova Body",
+        "quantity": 1,
+        "initialPrice": 35000
+      },
+      {
+        "productName": "Утягивающие леггинсы Nova Fit",
+        "quantity": 1,
+        "initialPrice": 18000
+      }
+    ]
+  }
+]
